@@ -6,8 +6,8 @@ Thalam: "Khanda Ekam"
 ---
 
 \beatDuration(4)
-\breaks(10)
 \cycle("5")
+\breaks(10)
 
 ># Pallavi
 
